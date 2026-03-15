@@ -32,7 +32,7 @@ export default function Contact() {
 
   return (
     <section className="py-24 bg-brand-champagne/20" id="contato">
-      <div className="container mx-auto px-10 md:px-6">
+      <div className="container mx-auto px-6 md:px-6">
         <div className="flex flex-col lg:flex-row gap-16 items-start">
           {/* Info Section */}
           <motion.div 
@@ -113,7 +113,7 @@ export default function Contact() {
             initial={{ x: 30, opacity: 0 }}
             whileInView={{ x: 0, opacity: 1 }}
             viewport={{ once: true }}
-            className="w-full lg:w-7/12 bg-white rounded-[48px] p-8 md:p-16 shadow-2xl shadow-brand-green/5 border border-brand-green/5"
+            className="w-full lg:w-7/12 bg-white rounded-[32px] md:rounded-[48px] p-6 md:p-16 shadow-2xl shadow-brand-green/5 border border-brand-green/5"
           >
             {submitted ? (
               <div className="h-full flex flex-col items-center justify-center py-12 text-center animate-in fade-in zoom-in duration-500">
@@ -194,14 +194,14 @@ export default function Contact() {
                 <button 
                   type="submit" 
                   disabled={isSubmitting}
-                  className="w-full bg-brand-green text-brand-champagne py-5 rounded-2xl font-bold text-lg hover:bg-brand-green/95 hover:scale-[1.01] active:scale-[0.99] transition-all shadow-xl shadow-brand-green/20 flex items-center justify-center gap-3 disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer group"
+                  className="w-full bg-brand-green text-brand-gold py-4 md:py-5 rounded-xl md:rounded-2xl font-bold text-sm md:text-lg hover:bg-brand-green/95 hover:scale-[1.01] active:scale-[0.99] transition-all shadow-xl shadow-brand-green/20 flex items-center justify-center gap-2 md:gap-4 disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer group"
                 >
                   {isSubmitting ? (
-                    <div className="w-6 h-6 border-4 border-brand-champagne/30 border-t-brand-champagne rounded-full animate-spin" />
+                    <div className="w-5 h-5 border-3 border-brand-gold/30 border-t-brand-gold rounded-full animate-spin" />
                   ) : (
                     <>
-                      Solicitar Atendimento Estratégico
-                      <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                      <span className="truncate">Solicitar Atendimento Estratégico</span>
+                      <ArrowRight className="w-4 h-4 md:w-5 md:h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform" />
                     </>
                   )}
                 </button>

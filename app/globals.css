@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-syne), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-green: #062614;
+  --color-brand-gold: #C5A059;
+  --color-brand-champagne: #FDF9F3;
+  
+  --color-surface-white: #FFFFFF;
+  --color-text-main: #062614;
+  --color-text-muted: #5A6D60;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #FDF9F3;
+  --foreground: #062614;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+}

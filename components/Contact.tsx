@@ -32,7 +32,7 @@ export default function Contact() {
 
   return (
     <section className="py-24 bg-brand-champagne/20" id="contato">
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-10 md:px-6">
         <div className="flex flex-col lg:flex-row gap-16 items-start">
           {/* Info Section */}
           <motion.div 
@@ -54,26 +54,26 @@ export default function Contact() {
             <div className="grid grid-cols-1 gap-4">
               <a 
                 href="mailto:ip.contabilidade.premium@gmail.com"
-                className="flex gap-6 items-center p-6 bg-white rounded-3xl shadow-sm border border-brand-green/5 hover:border-brand-gold/40 hover:bg-brand-gold/5 transition-all group"
+                className="flex gap-5 md:gap-6 items-center p-5 md:p-6 bg-white rounded-3xl shadow-sm border border-brand-green/5 hover:border-brand-gold/40 hover:bg-brand-gold/5 transition-all group"
               >
-                <div className="w-12 h-12 bg-brand-gold rounded-2xl flex items-center justify-center text-brand-green shadow-lg shadow-brand-gold/20 group-hover:scale-110 transition-transform">
+                <div className="w-14 h-14 bg-brand-gold rounded-2xl flex items-center justify-center text-brand-green shadow-lg shadow-brand-gold/20 group-hover:scale-110 transition-transform flex-shrink-0">
                   <Mail className="w-6 h-6" />
                 </div>
-                <div>
+                <div className="min-w-0 flex-1">
                   <p className="text-[10px] font-bold text-brand-gold uppercase tracking-widest mb-1">E-mail</p>
-                  <p className="text-brand-green font-bold text-sm md:text-base">ip.contabilidade.premium@gmail.com</p>
+                  <p className="text-brand-green font-bold text-sm md:text-base truncate">ip.contabilidade.premium@gmail.com</p>
                 </div>
               </a>
 
               <a 
                 href="https://wa.me/5577981572871"
                 target="_blank"
-                className="flex gap-6 items-center p-6 bg-white rounded-3xl shadow-sm border border-brand-green/5 hover:border-brand-gold/40 hover:bg-brand-gold/5 transition-all group"
+                className="flex gap-5 md:gap-6 items-center p-5 md:p-6 bg-white rounded-3xl shadow-sm border border-brand-green/5 hover:border-brand-gold/40 hover:bg-brand-gold/5 transition-all group"
               >
-                <div className="w-12 h-12 bg-brand-gold rounded-2xl flex items-center justify-center text-brand-green shadow-lg shadow-brand-gold/20 group-hover:scale-110 transition-transform">
+                <div className="w-14 h-14 bg-brand-gold rounded-2xl flex items-center justify-center text-brand-green shadow-lg shadow-brand-gold/20 group-hover:scale-110 transition-transform flex-shrink-0">
                   <Phone className="w-6 h-6" />
                 </div>
-                <div>
+                <div className="min-w-0 flex-1">
                   <p className="text-[10px] font-bold text-brand-gold uppercase tracking-widest mb-1">WhatsApp</p>
                   <p className="text-brand-green font-bold text-sm md:text-base">(77) 98157-2871</p>
                 </div>
@@ -82,12 +82,12 @@ export default function Contact() {
               <a 
                 href="https://instagram.com/ip.contabilidade_"
                 target="_blank"
-                className="flex gap-6 items-center p-6 bg-white rounded-3xl shadow-sm border border-brand-green/5 hover:border-brand-gold/40 hover:bg-brand-gold/5 transition-all group"
+                className="flex gap-5 md:gap-6 items-center p-5 md:p-6 bg-white rounded-3xl shadow-sm border border-brand-green/5 hover:border-brand-gold/40 hover:bg-brand-gold/5 transition-all group"
               >
-                <div className="w-12 h-12 bg-brand-gold rounded-2xl flex items-center justify-center text-brand-green shadow-lg shadow-brand-gold/20 group-hover:scale-110 transition-transform">
+                <div className="w-14 h-14 bg-brand-gold rounded-2xl flex items-center justify-center text-brand-green shadow-lg shadow-brand-gold/20 group-hover:scale-110 transition-transform flex-shrink-0">
                   <Instagram className="w-6 h-6" />
                 </div>
-                <div>
+                <div className="min-w-0 flex-1">
                   <p className="text-[10px] font-bold text-brand-gold uppercase tracking-widest mb-1">Instagram</p>
                   <p className="text-brand-green font-bold text-sm md:text-base">@ip.contabilidade_</p>
                 </div>

@@ -17,7 +17,7 @@ export default function Hero() {
         <div className="absolute bottom-1/4 -right-20 w-[500px] h-[500px] bg-brand-gold/5 rounded-full blur-[150px]" />
       </div>
 
-      <div className="container mx-auto px-6 z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div className="container mx-auto px-10 md:px-6 z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <motion.div
           initial={{ x: -50, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
@@ -31,13 +31,13 @@ export default function Hero() {
             </span>
           </div>
 
-          <h1 className="text-6xl md:text-8xl font-display font-extrabold text-white leading-[1.05]">
+          <h1 className="text-5xl md:text-8xl font-display font-extrabold text-white leading-[1.05]">
             Estratégia <br />
             <span className="text-brand-gold underline decoration-brand-gold/30 underline-offset-8">Patrimonial</span> <br />
             de Elite
           </h1>
 
-          <p className="text-xl md:text-2xl text-white/70 max-w-lg leading-relaxed font-body">
+          <p className="text-lg md:text-2xl text-white/70 max-w-lg leading-relaxed font-body">
             Transparência e segurança jurídica para o crescimento do seu patrimônio com assessoria de alto nível.
           </p>
 
@@ -92,9 +92,9 @@ export default function Hero() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-brand-green to-transparent opacity-60" />
             
-            <div className="absolute bottom-10 left-10 right-10 p-8 bg-brand-green/80 backdrop-blur-md border border-brand-gold/20 rounded-3xl">
-              <p className="text-brand-gold font-bold uppercase tracking-widest text-xs mb-2">Contato Direto</p>
-              <p className="text-white text-xl font-bold">(77) 98157-2871</p>
+            <div className="absolute bottom-6 left-6 right-6 md:bottom-10 md:left-10 md:right-10 p-6 md:p-8 bg-brand-green/80 backdrop-blur-md border border-brand-gold/20 rounded-3xl">
+              <p className="text-brand-gold font-bold uppercase tracking-widest text-[10px] md:text-xs mb-2">Contato Direto</p>
+              <p className="text-white text-lg md:text-xl font-bold">(77) 98157-2871</p>
             </div>
           </div>
         </motion.div>

@@ -10,7 +10,7 @@ export default function Navbar() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.8, ease: "circOut" }}
-      className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-3 mx-auto mt-4 max-w-7xl backdrop-blur-md bg-brand-green/90 rounded-2xl border border-brand-gold/20 shadow-2xl"
+      className="fixed top-0 left-4 right-4 z-50 flex items-center justify-between px-4 md:px-8 py-3 mx-auto mt-4 max-w-7xl backdrop-blur-md bg-brand-green/90 rounded-2xl border border-brand-gold/20 shadow-2xl"
     >
       <div className="flex items-center gap-3">
         <Logo className="w-12 h-12" />
